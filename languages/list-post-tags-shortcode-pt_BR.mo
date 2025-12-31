@@ -1,0 +1,1 @@
+list-post-tags-shortcode-pt_BR.mo
