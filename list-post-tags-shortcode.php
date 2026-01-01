@@ -3,7 +3,7 @@
  * Plugin Name: List Post Tags Shortcode
  * Plugin URI: https://wordpress.andremoura.com
  * Description: Shortcode [list_post_tags] to list all post tags on the site with options for format, sorting, exclusion, and caching.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Andre Moura
  * Author URI: https://www.andremoura.com/
  * License: GPLv2 or later
@@ -166,6 +166,18 @@ class WLPT_Admin_Settings {
                 'slug'        => 'list-post-tags-shortcode',
                 'description' => 'Display all post tags on your site using a simple shortcode with customizable format, sorting, and caching options.',
                 'current'     => true,
+            ),
+            array(
+                'name'        => 'Easy Bulk Date Editor',
+                'slug'        => 'easy-bulk-date-editor',
+                'description' => 'Easy Bulk Date Editor is a lightweight WordPress admin plugin that allows editors and administrators to bulk edit post publication dates with precision and control.',
+                'current'     => false,
+            ),
+            array(
+                'name'        => 'Easy XML Sitemap',
+                'slug'        => 'easy-xml-sitemap',
+                'description' => 'Easy XML Sitemap is a lightweight and extensible XML sitemap plugin for WordPress.',
+                'current'     => false,
             ),
         );
     }
