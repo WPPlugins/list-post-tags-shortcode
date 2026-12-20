@@ -1,53 +1,164 @@
-# Copyright (C) 2025 Andre Moura
+# Copyright (C) 2026 Andre Moura
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: List Post Tags Shortcode 1.0.0\n"
+"Project-Id-Version: List Post Tags Shortcode 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/list-post-tags-shortcode\n"
-"POT-Creation-Date: 2025-12-22 12:00+0000\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"Language: en\n"
+"POT-Creation-Date: 2026-12-20 12:00+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator:手動生成\n"
 "X-Domain: list-post-tags-shortcode\n"
 
-#: list-post-tags-shortcode.php:245
-#, php-format
-msgid "Hey! We noticed you've been using %s for a while. Would you mind leaving a review on WordPress.org? It really helps us keep improving the plugin!"
+#: includes/class-wlpt-admin-settings.php:28
+msgid "Display all post tags on your site using a simple shortcode with customizable format, sorting, and caching options."
 msgstr ""
 
-#: list-post-tags-shortcode.php:254
-msgid "Rate now"
+#: includes/class-wlpt-admin-settings.php:34
+msgid "A lightweight admin plugin that allows editors and administrators to bulk edit post publication dates with precision and control."
 msgstr ""
 
-#: list-post-tags-shortcode.php:259
-msgid "Remind me later"
+#: includes/class-wlpt-admin-settings.php:40
+msgid "A lightweight and extensible XML sitemap plugin for WordPress."
 msgstr ""
 
-#: list-post-tags-shortcode.php:264
-msgid "Don't show again"
+#: includes/class-wlpt-admin-settings.php:59 includes/class-wlpt-admin-settings.php:60
+msgid "List Post Tags"
 msgstr ""
 
-#. Plugin Name of the plugin/theme
-msgid "List Post Tags Shortcode"
+#: includes/class-wlpt-admin-settings.php:113
+msgid "Usage & Documentation"
 msgstr ""
 
-#. Plugin URI of the plugin/theme
-msgid "https://wordpress.andremoura.com"
+#: includes/class-wlpt-admin-settings.php:116
+msgid "Our Plugins"
 msgstr ""
 
-#. Description of the plugin/theme
-msgid "Shortcode [list_post_tags] to list all post tags on the site with options for format, sorting, exclusion, and caching."
+#: includes/class-wlpt-admin-settings.php:121
+msgid "How to Use the Shortcode"
 msgstr ""
 
-#. Author of the plugin/theme
-msgid "Andre Moura"
+#: includes/class-wlpt-admin-settings.php:125
+msgid "Basic Usage:"
 msgstr ""
 
-#. Author URI of the plugin/theme
-msgid "https://www.andremoura.com/"
+#: includes/class-wlpt-admin-settings.php:126
+msgid "Simply add the shortcode to any page, post, or widget where you want to display your tags."
 msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:130
+msgid "Basic Shortcode"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:132
+msgid "Advanced Examples"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:135
+msgid "Inline list with post counts, sorted by popularity"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:136
+msgid "Comma-separated with custom class"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:137
+msgid "Exclude specific tags and disable caching"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:138
+msgid "Show all tags including empty ones"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:141
+msgid "Available Attributes"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:146
+msgid "Attribute"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:147
+msgid "Values"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:148
+msgid "Default"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:149
+msgid "Description"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:157
+msgid "Display format"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:163
+msgid "Sort criteria"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:169
+msgid "Sort direction"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:175
+msgid "Display post count"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:179
+msgid "Comma-separated IDs"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:181
+msgid "Tags to exclude"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:187
+msgid "Hide tags with no posts"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:191
+msgid "Number (seconds)"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:193
+msgid "Cache duration (0 to disable)"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:197
+msgid "String"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:199
+msgid "Custom CSS class"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:204
+msgid "Styling Your Tags"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:206
+msgid "The plugin outputs semantic HTML with CSS classes for easy styling. Add this to your theme's CSS or use the Customizer:"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:208
+msgid "Example CSS"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:212
+msgid "More Plugins by Andre Moura"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:214
+msgid "Check out other WordPress plugins by the same developer:"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:228
+msgid "Current Plugin"
+msgstr ""
+
+#: includes/class-wlpt-admin-settings.php:241
+msgid "Visit %s for more WordPress resources and updates."
+msgstr ""
+
